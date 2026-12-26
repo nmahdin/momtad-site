@@ -476,6 +476,15 @@ section {
     overflow: hidden;
     background-color: #ffffff;
     border: 1px solid var(--line-subtle);
+    font-family: var(--font-noise);
+}
+
+.event-card h3,
+.event-card p,
+.event-card a,
+.event-card span,
+.event-card button {
+    font-family: var(--font-noise);
 }
 
 .event-info {
