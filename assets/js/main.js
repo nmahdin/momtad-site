@@ -1,4 +1,6 @@
 (() => {
+    document.documentElement.classList.add('js-enabled');
+
     const header = document.getElementById('site-header');
     const headerBrand = document.getElementById('header-brand');
     const heroLogo = document.getElementById('hero-logo');
@@ -6,6 +8,29 @@
     const mobileDrawer = document.getElementById('mobile-drawer');
     const navLinks = Array.from(document.querySelectorAll('[data-nav-link]'));
     const sections = Array.from(document.querySelectorAll('main section[id], footer[id]'));
+
+    // Scroll-reveal animations between sections
+    const revealTargets = Array.from(
+        document.querySelectorAll('.about .container, .events .container, .podcast .container, .site-footer .container')
+    );
+    revealTargets.forEach((el) => el.classList.add('reveal'));
+
+    if ('IntersectionObserver' in window) {
+        const revealObserver = new IntersectionObserver(
+            (entries, observer) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-revealed');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            },
+            { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+        );
+        revealTargets.forEach((el) => revealObserver.observe(el));
+    } else {
+        revealTargets.forEach((el) => el.classList.add('is-revealed'));
+    }
 
     // Header border on scroll
     const updateHeaderScroll = () => {
