@@ -96,11 +96,11 @@ usort($contactLinks, static fn(array $a, array $b): int => ($a['order'] ?? 99) <
     <?php if (!empty($site['og_image'])): ?>
     <meta property="og:image" content="<?= e($site['og_image']) ?>">
     <?php endif; ?>
-    <link rel="icon" type="image/svg+xml" href="<?= e($site['favicon']) ?>">
+    <link rel="icon" type="image/svg+xml" href="<?= e($site['favicon']) ?>?v=<?= @filemtime(__DIR__ . '/' . $site['favicon']) ?: '1' ?>">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700&display=swap">
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css?v=<?= @filemtime(__DIR__ . '/assets/css/style.css') ?: '1' ?>">
 </head>
 <body>
     <a class="skip-link" href="#main-content">پرش به محتوای اصلی</a>
@@ -427,6 +427,6 @@ usort($contactLinks, static fn(array $a, array $b): int => ($a['order'] ?? 99) <
         </div>
     </footer>
 
-    <script src="assets/js/main.js" defer></script>
+    <script src="assets/js/main.js?v=<?= @filemtime(__DIR__ . '/assets/js/main.js') ?: '1' ?>" defer></script>
 </body>
 </html>
