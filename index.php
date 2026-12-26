@@ -97,7 +97,9 @@ usort($contactLinks, static fn(array $a, array $b): int => ($a['order'] ?? 99) <
     <meta property="og:image" content="<?= e($site['og_image']) ?>">
     <?php endif; ?>
     <link rel="icon" type="image/svg+xml" href="<?= e($site['favicon']) ?>">
-    <link rel="preload" href="assets/fonts/Regular.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;700&display=swap">
     <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
