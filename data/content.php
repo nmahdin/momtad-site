@@ -106,17 +106,17 @@ return [
         // فقط مواردی که url پر داشته باشند نمایش داده می‌شوند
         'links' => [
             [
-                'label' => 'دنبال کردن ممتد',
-                'channel_name' => 'کانال رسمی ممتد',
+                'label' => 'کانال تلگرام ممتد',
+                'channel_name' => 'تلگرام ممتد',
                 'type' => 'channel',
-                'url' => 'https://t.me/momtad',
+                'url' => 'https://t.me/momtad_group',
                 'order' => 1,
             ],
             [
-                'label' => 'ارتباط با ما',
-                'channel_name' => 'گفت‌وگو با گروه',
-                'type' => 'contact',
-                'url' => 'mailto:info@momtad.ir',
+                'label' => 'کانال بله ممتد',
+                'channel_name' => 'بله ممتد',
+                'type' => 'channel',
+                'url' => 'https://ble.ir/momtad_group',
                 'order' => 2,
             ],
         ],
