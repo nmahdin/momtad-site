@@ -1,0 +1,21 @@
+# Prevent directory listing
+Options -Indexes
+
+# Block direct HTTP access to the data folder
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^data/ - [F,L]
+</IfModule>
+
+# Default charset
+AddDefaultCharset UTF-8
+
+# Basic browser caching for static assets
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css "access plus 7 days"
+    ExpiresByType application/javascript "access plus 7 days"
+    ExpiresByType image/svg+xml "access plus 30 days"
+    ExpiresByType image/webp "access plus 30 days"
+    ExpiresByType font/ttf "access plus 30 days"
+</IfModule>
