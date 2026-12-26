@@ -25,8 +25,8 @@
     --line-gold: rgba(194, 163, 107, 0.72);
     --header-h: 72px;
     --container-max: 1120px;
-    --radius-card: 16px;
-    --radius-btn: 10px;
+    --radius-card: 28px 28px 28px 8px;
+    --radius-btn: 24px 24px 24px 6px;
     --font-sans: "Vazirmatn", "IRANSans", "Segoe UI", Tahoma, sans-serif;
     --font-noise: "NoiseFont", var(--font-sans);
 }
