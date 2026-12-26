@@ -108,14 +108,14 @@ return [
             [
                 'label' => 'کانال تلگرام ممتد',
                 'channel_name' => 'تلگرام ممتد',
-                'type' => 'channel',
+                'type' => 'telegram',
                 'url' => 'https://t.me/momtad_group',
                 'order' => 1,
             ],
             [
                 'label' => 'کانال بله ممتد',
                 'channel_name' => 'بله ممتد',
-                'type' => 'channel',
+                'type' => 'bale',
                 'url' => 'https://ble.ir/momtad_group',
                 'order' => 2,
             ],
