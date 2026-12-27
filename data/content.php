@@ -12,7 +12,7 @@ return [
         'tagline' => 'روایتی پیوسته از حیات مهدوی',
         'title' => 'ممتد | روایتی پیوسته از حیات مهدوی',
         'description' => 'با ممتد آشنا شوید، رویدادهای پیش رو را ببینید و به پادکست روایت گوش دهید.',
-        'url' => '', // پس از تعیین دامنهٔ نهایی درج شود، مثل: https://momtad.ir
+        'url' => 'https://momtadgroup.ir/',
         'logo_dark' => 'assets/images/m-dark.svg',
         'logo_inverse' => 'assets/images/m-inverse.svg',
         'favicon' => 'assets/images/favicon.svg',
@@ -67,7 +67,7 @@ return [
             'status' => 'open',
             'status_note' => 'ثبت‌نام در سایت نویز انجام می‌شود',
             'cta_label' => 'معرفی و ثبت نام در رویداد نویز',
-            'cta_url' => 'https://noise.morvarid-daron.ir/',
+            'cta_url' => 'https://noise.momtadgroup.ir/',
             'report_label' => 'دیدن گزارش',
             'report_url' => '',
             'notice' => '',
